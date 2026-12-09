@@ -1,0 +1,25 @@
+{
+  "model_path": "/absolute/path/to/model",
+  "cameras_path": "/absolute/path/to/cameras.json",
+  "iteration": -1,
+  "sh_degree": 3,
+  "observed_ids": ["image_used_for_training.jpg"],
+  "candidate_ids": ["candidate_pose.jpg"],
+  "evaluation_ids": ["held_out_evaluation.jpg"],
+  "max_image_size": 800,
+  "chunk_size": 65536,
+  "min_target_mass": 0.000001,
+  "min_target_fraction": 0.0,
+  "history_near": 0.2,
+  "history_far": 100.0,
+  "antialiasing": false,
+  "compute_cov3D_python": false,
+  "white_background": false,
+  "provenance": {
+    "mode": "sanity_only",
+    "checkpoint_training_ids": null,
+    "training_evidence": "Replace with training log or actual training-list provenance when available",
+    "pose_estimation_images": "unknown",
+    "initial_point_cloud_images": "unknown"
+  }
+}
